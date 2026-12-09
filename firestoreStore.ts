@@ -12,7 +12,7 @@ import type {
   UpdatePaymentMethodInput,
   UpdateProductInput,
 } from './storeTypes';
-import type { AdminOverview, OrderItem, OrderRecord, OrderStatus, PaymentMethod, Product } from '../types';
+import type { AdminOverview, OrderItem, OrderRecord, OrderStatus, PaymentMethod, Product } from './types';
 
 interface StoredOrderDoc {
   id: string;

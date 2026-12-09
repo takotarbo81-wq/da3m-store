@@ -1,5 +1,5 @@
 import crypto from 'node:crypto';
-import type { PaymentMethod, Product } from '../types';
+import type { PaymentMethod, Product } from './types';
 
 export function getInitialProducts(now: string): Product[] {
   return [

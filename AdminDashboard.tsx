@@ -16,8 +16,8 @@ import {
   X,
   XCircle,
 } from 'lucide-react';
-import { ORDER_STATUS_META, formatDateAr, formatUsd } from '../lib/constants';
-import type { AdminOverview, AdminStatus, OrderRecord, OrderStatus, PaymentMethod, Product } from '../types';
+import { ORDER_STATUS_META, formatDateAr, formatUsd } from './constants';
+import type { AdminOverview, AdminStatus, OrderRecord, OrderStatus, PaymentMethod, Product } from './types';
 
 interface AdminDashboardProps {
   adminToken: string | null;

@@ -11,8 +11,10 @@
 - رابط الدعم وتكت Discord: `https://discord.gg/kDN9Y5WFUw`
 
 ## التشغيل المحلي
+استخدم Node.js 22 ‏(`nvm use` من جذر المشروع) وnpm.
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
