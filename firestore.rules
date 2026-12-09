@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // جميع عمليات المتجر والطلبات والإدارة تتم حصراً عبر خادم API المحمي (firebase-admin).
+    // إغلاق الوصول المباشر من المتصفح يمنع أي تلاعب بالأسعار أو المخزون أو بيانات العملاء.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

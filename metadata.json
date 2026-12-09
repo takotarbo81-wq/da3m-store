@@ -1,0 +1,6 @@
+{
+  "name": "DA3M STORE",
+  "description": "متجر DA3M STORE الرقمي الرسمي لسيرفر Discord — بطاقات Visa واشتراكات Nitro و Netflix و Crunchyroll و Steam مع دفع Crypto آمن وتتبع فوري للطلبات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
