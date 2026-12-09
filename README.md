@@ -12,7 +12,7 @@
 
 ## التشغيل المحلي
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
