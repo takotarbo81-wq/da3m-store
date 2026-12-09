@@ -1,4 +1,4 @@
-import type { OrderStatus } from '../types';
+import type { OrderStatus } from './types';
 
 export const DISCORD_INVITE_URL = 'https://discord.gg/kDN9Y5WFUw';
 

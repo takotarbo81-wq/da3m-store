@@ -1,12 +1,12 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { ArrowDownLeft, Check, Copy, ExternalLink, Search } from 'lucide-react';
-import { AdminDashboard } from './components/AdminDashboard';
-import { CartCheckoutDrawer } from './components/CartCheckoutDrawer';
-import { Navbar } from './components/Navbar';
-import { OrderTracker } from './components/OrderTracker';
-import { ProductCard } from './components/ProductCard';
-import { ProductDetailModal } from './components/ProductDetailModal';
-import { DISCORD_INVITE_URL } from './lib/constants';
+import { AdminDashboard } from './AdminDashboard';
+import { CartCheckoutDrawer } from './CartCheckoutDrawer';
+import { Navbar } from './Navbar';
+import { OrderTracker } from './OrderTracker';
+import { ProductCard } from './ProductCard';
+import { ProductDetailModal } from './ProductDetailModal';
+import { DISCORD_INVITE_URL } from './constants';
 import type { CartItem, OrderRecord, PaymentMethod, Product } from './types';
 
 const HERO_IMAGE = '/src/assets/images/hero_da3m_store_1796809279817.jpg';

@@ -11,8 +11,8 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
-import { DISCORD_INVITE_URL, formatUsd } from '../lib/constants';
-import type { CartItem, OrderRecord, PaymentMethod } from '../types';
+import { DISCORD_INVITE_URL, formatUsd } from './constants';
+import type { CartItem, OrderRecord, PaymentMethod } from './types';
 
 interface CartCheckoutDrawerProps {
   open: boolean;

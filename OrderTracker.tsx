@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { CheckCircle2, Clock, ExternalLink, Search, ShieldCheck, XCircle } from 'lucide-react';
-import { DISCORD_INVITE_URL, ORDER_STATUS_META, formatDateAr, formatUsd } from '../lib/constants';
-import type { OrderRecord } from '../types';
+import { DISCORD_INVITE_URL, ORDER_STATUS_META, formatDateAr, formatUsd } from './constants';
+import type { OrderRecord } from './types';
 
 interface OrderTrackerProps {
   initialOrderNumber?: string;

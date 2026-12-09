@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { PackageCheck, Plus, ShieldAlert } from 'lucide-react';
-import { formatUsd } from '../lib/constants';
-import type { Product } from '../types';
+import { formatUsd } from './constants';
+import type { Product } from './types';
 
 interface ProductCardProps {
   product: Product;

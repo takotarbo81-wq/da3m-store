@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Menu, ShoppingBag, X } from 'lucide-react';
-import { DISCORD_INVITE_URL } from '../lib/constants';
+import { DISCORD_INVITE_URL } from './constants';
 
 interface NavbarProps {
   activeView: 'store' | 'admin';

@@ -1,4 +1,4 @@
-import type { AdminOverview, OrderRecord, OrderStatus, PaymentMethod, Product } from '../types';
+import type { AdminOverview, OrderRecord, OrderStatus, PaymentMethod, Product } from './types';
 
 export interface CreateOrderInput {
   customerName: string;

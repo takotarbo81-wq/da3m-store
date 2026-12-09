@@ -54,7 +54,7 @@
 1. ارفع المشروع إلى مستودع خاص على **GitHub**.
 2. سجّل الدخول إلى [Netlify](https://www.netlify.com) مجاناً.
 3. اختر **Add new site -> Import an existing project -> GitHub** ثم اختر المستودع.
-4. سيقرأ Netlify ملف `netlify.toml` تلقائياً (`npm run build`, `dist`, `netlify/functions`).
+4. يحدد ملف `.nvmrc` إصدار Node.js 22، ويستخدم Netlify ‏npm مع `package-lock.json`. يحدد `netlify.toml` أمر البناء `npm run build` ومجلد النشر `dist` ودالة واجهة المتجر في `netlify/functions`.
 5. افتح **Site configuration -> Environment variables** وأضف المتغيرات الخمسة المذكورة أعلاه.
 6. اضغط **Deploy site**.
 
